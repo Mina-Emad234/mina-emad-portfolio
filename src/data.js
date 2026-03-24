@@ -157,7 +157,7 @@ export const profile = {
     {
         name: "NOUR ALQABAS",
         tech: "Laravel, Filament, Livewire, Tailwind, Wasabi Integration",
-        webApp: "https://nouralqabas.edu.jo/admin/login",
+        webApp: "https://nouralqabas.edu.jo",
         type: "LMS"
     },
     {
@@ -176,7 +176,7 @@ export const profile = {
     },
     {
         name: "BUYINGREWARDS",
-        tech: "Laravel, Filament, Cashpre & Fedex APIs, Laravel Reverb, Firebase",
+        tech: "Laravel, Filament, Cashpro & Fedex APIs, Laravel Reverb, Firebase",
         webApp: "https://buyingrewards.com/",
         type: "E-commerce Platform"
     },
