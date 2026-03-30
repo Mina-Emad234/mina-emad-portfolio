@@ -159,9 +159,19 @@ import { GraduationCap, MapPin, Calendar, Briefcase } from 'lucide-vue-next'
 }
 
 @media (max-width: 576px) {
+  .section-header h2 { font-size: 2rem; }
+  .about-text { padding: 1.5rem; }
   .info-metrics {
     flex-wrap: wrap;
-    gap: 2rem;
+    gap: 1.5rem;
+    justify-content: center;
+  }
+  .metric-value { font-size: 1.5rem; }
+  .about-details .detail-card {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 1rem;
   }
 }
 </style>

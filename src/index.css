@@ -142,3 +142,21 @@ button {
         transform: translateY(0);
     }
 }
+
+@media (max-width: 768px) {
+    section {
+        padding: 4rem 0;
+    }
+    .container {
+        padding: 0 1.5rem;
+    }
+}
+
+@media (max-width: 576px) {
+    section {
+        padding: 3rem 0;
+    }
+    .container {
+        padding: 0 1rem;
+    }
+}

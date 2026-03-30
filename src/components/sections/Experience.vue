@@ -154,4 +154,14 @@ import { Briefcase, MapPin, Calendar } from 'lucide-vue-next'
     justify-content: flex-start;
   }
 }
+
+@media (max-width: 576px) {
+  .timeline::before { left: 15px; }
+  .timeline-dot { left: -5px; width: 30px; height: 30px; }
+  .timeline-dot svg { width: 14px; height: 14px; }
+  .timeline-item { padding-left: 45px; margin-bottom: 3rem; }
+  .timeline-content { padding: 1.5rem; }
+  .role-group h3 { font-size: 1.1rem; }
+  .achievements li { font-size: 0.9rem; padding-left: 1rem; }
+}
 </style>

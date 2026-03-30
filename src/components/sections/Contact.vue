@@ -166,4 +166,13 @@ h3 {
     gap: 4rem;
   }
 }
+
+@media (max-width: 576px) {
+  h3 { font-size: 1.5rem; }
+  .contact-info p { font-size: 1rem; margin-bottom: 2rem; }
+  .contact-card { padding: 1.2rem; flex-direction: column; text-align: center; gap: 1rem; }
+  .social-grid { grid-template-columns: 1fr; gap: 1rem; }
+  .social-tile { padding: 1.5rem; }
+  .cta-box { padding: 1.5rem; }
+}
 </style>

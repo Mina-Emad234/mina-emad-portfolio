@@ -166,4 +166,12 @@ const getIcon = (type) => {
   opacity: 0;
   transform: scale(0.9);
 }
+
+@media (max-width: 576px) {
+  .project-filters { flex-direction: column; gap: 0.8rem; margin-bottom: 2.5rem; }
+  .filter-btn { padding: 0.8rem; width: 100%; }
+  .projects-grid { grid-template-columns: 1fr; }
+  .project-card { padding: 1.5rem; min-height: auto; }
+  .project-card h3 { font-size: 1.25rem; }
+}
 </style>

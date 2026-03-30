@@ -235,6 +235,12 @@ h1 {
 }
 
 @media (max-width: 576px) {
-  h1 { font-size: 2.8rem; }
+  .hero { padding-top: 80px; }
+  h1 { font-size: 2.2rem; }
+  .description { font-size: 1rem; margin-bottom: 2rem; }
+  .hero-actions { flex-direction: column; width: 100%; gap: 1rem; }
+  .btn-primary { width: 100%; justify-content: center; }
+  .code-card { padding: 1rem; overflow-x: auto; }
+  .code-card pre { font-size: 0.8rem; }
 }
 </style>

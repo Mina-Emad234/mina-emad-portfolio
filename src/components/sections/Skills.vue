@@ -121,4 +121,12 @@ const skillCategories = [
   color: var(--text-main);
   border-color: rgba(255, 255, 255, 0.05);
 }
+
+@media (max-width: 576px) {
+  .skills-grid { gap: 1.5rem; margin-bottom: 4rem; }
+  .skill-category { padding: 1.5rem; }
+  .category-header h3 { font-size: 1.1rem; }
+  .soft-skills h3 { font-size: 1.25rem; }
+  .soft-skill-item { padding: 0.8rem 1.2rem; font-size: 0.9rem; }
+}
 </style>

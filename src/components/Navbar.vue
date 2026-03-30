@@ -153,4 +153,10 @@ const navLinks = [
   opacity: 0;
   transform: translateY(-10px);
 }
+
+@media (max-width: 576px) {
+  .logo { font-size: 1.2rem; }
+  .mobile-menu { padding: 1.5rem 1rem; }
+  .navbar { padding: 1rem 0; }
+}
 </style>
