@@ -21,7 +21,7 @@ import { GraduationCap, MapPin, Calendar, Briefcase } from 'lucide-vue-next'
               <span class="metric-label">Years Experience</span>
             </div>
             <div class="metric">
-              <span class="metric-value">25+</span>
+              <span class="metric-value">30+</span>
               <span class="metric-label">Projects Delivered</span>
             </div>
             <div class="metric">
