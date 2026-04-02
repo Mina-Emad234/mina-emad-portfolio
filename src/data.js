@@ -161,7 +161,7 @@ export const profile = {
         type: "LMS"
     },
     {
-        name: "TAQWA",
+        name: "SMART TAQWA",
         tech: "Laravel, Filament, Firebase",
         webApp: "https://nouralqabas.edu.jo/",
         app: "https://play.google.com/store/apps/details?id=com.Taqwa.Taqwa.App.taqwa&pcampaignid=web_share",
@@ -170,7 +170,7 @@ export const profile = {
     {
         name: "CAKESHOP",
         tech: "Laravel, Filament, Firebase",
-        webApp: "https://nouralqabas.edu.jo/",
+        webApp: "https://cakeshopco.com/",
         app: "https://play.google.com/store/apps/details?id=com.mozaic.www.cakeshop&pcampaignid=web_share",
         type: "E-commerce"
     },
