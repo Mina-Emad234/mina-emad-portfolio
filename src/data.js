@@ -163,7 +163,6 @@ export const profile = {
     {
         name: "SMART TAQWA",
         tech: "Laravel, Filament, Firebase",
-        webApp: "https://nouralqabas.edu.jo/",
         app: "https://play.google.com/store/apps/details?id=com.Taqwa.Taqwa.App.taqwa&pcampaignid=web_share",
         type: "LMS"
     },
