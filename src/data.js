@@ -16,7 +16,7 @@ export const profile = {
     description: "Specialized in Web Programming and participated in the Ministry of Communications' youth qualification initiative."
   },
   skills: {
-    backend: ["PHP", "Laravel", "CodeIgniter", "Filament", "ExpressJS"],
+    backend: ["PHP", "Laravel", "CodeIgniter", "Filament", "JavaScript", "TypeScript", "Express.js"],
     database: ["MySQL", "PostgreSQL", "MongoDB", "Redis"],
     architecture: ["RESTful APIs", "GraphQL", "Microservices (RabbitMQ)", "Multitenancy", "System Design", "Design Patterns", "SOLID Principles", "DDD (Domain Driven Design)", "Web Scraping", "Caching", "Third-party services", "Unit Testing", "Feature Testing"],
     devops: ["Docker", "CI/CD (GitHub Actions)", "Git", "GitHub", "AWS"],
@@ -73,6 +73,12 @@ export const profile = {
     }
   ],
   projects: [
+    {
+      name: "Amri",
+      tech: "Express.js, Firebase, Socet.io, PostgreSQL",
+      app: "https://play.google.com/store/apps/details?id=com.amri.app.amri&pcampaignid=web_share",
+      type: "Beauty Services"
+    },
     { 
       name: "Lockey", 
       // dashboard: "https://admin.lokeyapp.com/admin/login", 
