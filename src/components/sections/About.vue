@@ -1,6 +1,6 @@
 <script setup>
 import { profile } from '../../data.js'
-import { GraduationCap, MapPin, Calendar, Briefcase } from 'lucide-vue-next'
+import { GraduationCap, Calendar, Briefcase } from 'lucide-vue-next'
 </script>
 
 <template>
@@ -32,14 +32,6 @@ import { GraduationCap, MapPin, Calendar, Briefcase } from 'lucide-vue-next'
         </div>
 
         <div class="about-details">
-          <div class="detail-card glass">
-            <MapPin :size="20" class="icon" />
-            <div class="detail-content">
-              <h3>Location</h3>
-              <p>{{ profile.location }}</p>
-            </div>
-          </div>
-          
           <div class="detail-card glass">
             <Calendar :size="20" class="icon" />
             <div class="detail-content">

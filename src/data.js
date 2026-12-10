@@ -8,7 +8,7 @@ export const profile = {
   whatsapp: "https://wa.me/201273530486",
   github: "https://github.com/Mina-Emad234",
   linkedin: "https://www.linkedin.com/in/mina-emad-2514a2243",
-  summary: "Results-oriented Backend Developer with 4 years of experience, primarily within dynamic startup environments. Proven track record in building scalable web applications from the ground up using PHP and Laravel. Expert in designing RESTful APIs, optimizing database performance, and integrating complex third-party services. Strong focus on applying Clean Architecture to deliver maintainable, high-performance backend solutions that drive business growth.",
+  summary: "Results-oriented Backend Software Engineer with 4+ years of experience building reliable, high-scale systems and AI-powered solutions within dynamic startup environments. Proven track record in architecting distributed backends, polyglot services, and production RAG/LLM workflows from the ground up using Node.js, Go, and Laravel. Expert in designing resilient APIs, optimizing database performance (PostgreSQL, Redis), and implementing event-driven messaging for graceful failure recovery. Focused on Clean Architecture and thoughtful engineering trade-offs to deliver maintainable, intelligent software that scales with business growth.",
   education: {
     degree: "Bachelor of Business Information System",
     institution: "Faculty of Commerce, Tanta University",
@@ -16,10 +16,31 @@ export const profile = {
     description: "Specialized in Web Programming and participated in the Ministry of Communications' youth qualification initiative."
   },
   skills: {
-    backend: ["PHP", "Laravel", "CodeIgniter", "Filament", "JavaScript", "TypeScript", "Express.js"],
-    database: ["MySQL", "PostgreSQL", "MongoDB", "Redis"],
-    architecture: ["RESTful APIs", "GraphQL", "Microservices (RabbitMQ)", "Multitenancy", "System Design", "Design Patterns", "SOLID Principles", "DDD (Domain Driven Design)", "Web Scraping", "Caching", "Third-party services", "Unit Testing", "Feature Testing"],
-    devops: ["Docker", "CI/CD (GitHub Actions)", "Git", "GitHub", "AWS"],
+    // What I build with
+    backend: ["PHP", "Laravel", "TypeScript", "Express.js", "Nest.js"],
+
+    // Where data lives, and how it stays fast
+    data: ["PostgreSQL", "MySQL", "MongoDB", "Redis (Caching)"],
+
+    // How I think: this is the engineering value
+    engineering: [
+      "System Design",
+      "Domain-Driven Design",
+      "SOLID & Design Patterns",
+      "RESTful APIs",
+      "Microservices (RabbitMQ)",
+      "Multitenancy",
+      "Third-party Integrations"
+    ],
+
+    // How I make it trustworthy in production
+    delivery: [
+      "Unit & Feature Testing",
+      "CI/CD (GitHub Actions)",
+      "Docker",
+      "AWS"
+    ],
+
     frontend: ["HTML", "CSS", "JavaScript", "jQuery", "Vue.js", "Livewire", "Tailwind CSS", "Bootstrap"]
   },
   softSkills: [
@@ -31,48 +52,63 @@ export const profile = {
   ],
   experience: [
     {
+      role: "Backend Mastery Program",
+      company: "Catalyst",
+      location: "Cairo, Egypt (Remote)",
+      period: "04/2026 – Present",
+      summary: "Focused on bridging theoretical systems design with production-grade implementation:",
+      achievements: [
+        "Distributed Systems & Messaging: Architected event-driven microservices using the Transactional Outbox pattern, RabbitMQ, and Redis Pub/Sub to ensure message reliability, idempotency, and fault tolerance.",
+        "Database & Performance Optimization: Mastered advanced indexing, query optimization, and caching strategies across relational (PostgreSQL/MySQL) and NoSQL (MongoDB/Redis) databases to prevent bottlenecks like N+1 queries and cache stampedes.",
+        "Clean Architecture & Code Quality: Applied SOLID principles, pragmatic Clean Architecture, and comprehensive automated testing (Jest) to build maintainable, high-confidence codebases.",
+        "Capstone Execution: Designed and built QuickBite, a multi-service backend system handling real-time order dispatch, geospatial agent matching, and asynchronous analytics."
+      ]
+    },
+    {
       role: "Backend Developer",
-      company: "Jolife for Information Technology",
-      location: "Jarash, Jordan (Remote)",
+      company: "JoLife for Information Technology",
+      location: "Remote",
       period: "11/2024 – 01/2026",
       achievements: [
-        "Optimized long-term maintainability, implementing Clean Architecture principles, reducing onboarding time for new developers by approximately 25%.",
-        "Developed high-performance RESTful APIs achieving a 40% reduction in server response time and a 35% increase in throughput.",
-        "Developed scalable, modular backend services following Clean Architecture principles; leveraged PHPUnit to ensure 99.9% system reliability during high-traffic periods."
+        "Architected modular backend systems applying Clean Architecture and SOLID principles to decouple business logic and streamline team collaboration across features.",
+        "Designed and optimized scalable RESTful APIs and relational database queries, improving response times and server throughput under production workloads.",
+        "Built maintainable, well-structured services with clear boundaries and reliable error handling to support long-term product scalability."
       ]
     },
     {
       role: "Backend Developer",
-      company: "DCC",
-      location: "Baghdad, Iraq (Remote)",
+      company: "DCC - السحابة الرقمية",
+      location: "Iraq (Remote)",
       period: "11/2023 – 09/2024",
       achievements: [
-        "Developed and maintained scalable backend features and managed third-party service integrations, while architecting CI/CD pipelines via GitHub Actions.",
-        "Ensuring system reliability through rigorous debugging and optimization."
+        "Developed and maintained scalable backend features and third-party service integrations across production applications.",
+        "Automated deployments and code quality checks using CI/CD pipelines, reducing release friction and accelerating bug resolution times.",
+        "Monitored system performance and stabilized production workflows on cloud/VPS environments to ensure high availability and consistent reliability."
       ]
     },
     {
-      role: "Backend Developer",
-      company: "We Can",
+      role: "Back End Developer",
+      company: "نستطيع - We Can",
       location: "Amman, Jordan (Remote)",
-      period: "10/2022 – 10/2023",
+      period: "10/2022 – 11/2023",
       achievements: [
-        "Translated complex business requirements into technical specs for 10+ cross-platform projects, ensuring 100% alignment between stakeholder vision and final API delivery.",
-        "Leveraged Agile methodologies to reduce \"feature creep,\" resulting in a 15% improvement in sprint completion rates."
-      ]
-    },
-    {
-      role: "Remote Backend Trainee",
-      company: "Online Internship",
-      location: "Online",
-      period: "09/2021 – 06/2022",
-      achievements: [
-        "Engaged in intensive professional development and project-based learning to master market-ready skills in a remote environment.",
-        "Collaborated with industry mentors to translate theoretical knowledge into practical solutions for digital communications challenges."
+        "Translated complex business requirements into clear technical specifications and backend architectures across 10+ client projects.",
+        "Collaborated within Agile workflows with product, frontend, and mobile teams to deliver consistent APIs and boost sprint completion rates.",
+        "Implemented reliable backend integrations and data workflows designed for maintainability and smooth handoffs across distributed teams."
       ]
     }
   ],
   projects: [
+    {
+      name: "QuickBite",
+      type: "Microservices Food Delivery",
+      tech: "Node.js, TypeScript, Go (chi), Express 5, PostgreSQL (PostGIS & Sharding), MongoDB, Redis, RabbitMQ, Socket.IO, Transactional Outbox, AWS S3, Docker",
+      services: [
+        { name: "Core Service", github: "https://github.com/Mina-Emad234/quickbite-core" },
+        { name: "Order Service", github: "https://github.com/Mina-Emad234/quickbite-order" },
+        { name: "Analytics Service", github: "https://github.com/Mina-Emad234/quickbite-analytics" }
+      ]
+    },
     {
       name: "Amri",
       tech: "Express.js, Firebase, Socet.io, PostgreSQL",

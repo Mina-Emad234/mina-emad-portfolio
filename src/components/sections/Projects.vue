@@ -62,6 +62,18 @@ const getIcon = (type) => {
               <a v-if="project.dashboard" :href="project.dashboard" target="_blank" title="Dashboard"><Layout :size="18" /></a>
               <a v-if="project.app || project.userApp" :href="project.app || project.userApp" target="_blank" title="Mobile App"><Smartphone :size="18" /></a>
               <a v-if="project.webApp" :href="project.webApp" target="_blank" title="Web App"><Monitor :size="18" /></a>
+              <a v-if="project.github" :href="project.github" target="_blank" title="GitHub"><Github :size="18" /></a>
+              <a
+                v-for="service in project.services"
+                :key="service.name"
+                :href="service.github"
+                target="_blank"
+                :title="`${service.name} (GitHub)`"
+                class="service-link"
+              >
+                <Github :size="15" />
+                <span>{{ service.name }}</span>
+              </a>
             </template>
             
             <!-- Internship Project Links -->
@@ -144,6 +156,8 @@ const getIcon = (type) => {
 
 .project-links {
   display: flex;
+  flex-wrap: wrap;
+  align-items: center;
   gap: 1.2rem;
   padding-top: 1.5rem;
   border-top: 1px solid var(--glass-border);
@@ -151,11 +165,28 @@ const getIcon = (type) => {
 
 .project-links a {
   color: var(--text-dim);
-  transition: color 0.3s ease;
+  transition: all 0.3s ease;
 }
 
 .project-links a:hover {
   color: var(--accent-primary);
+}
+
+.service-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.8rem;
+  font-weight: 500;
+  padding: 0.3rem 0.65rem;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--glass-border);
+}
+
+.service-link:hover {
+  border-color: var(--accent-primary);
+  background: rgba(0, 242, 254, 0.08);
 }
 
 /* Animations */

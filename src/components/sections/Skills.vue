@@ -1,14 +1,13 @@
 <script setup>
 import { profile } from '../../data.js'
-import { Database, Server, Layout, Wrench, Layers, CheckCircle } from 'lucide-vue-next'
+import { Database, Server, Layout, Wrench, Layers } from 'lucide-vue-next'
 
 const skillCategories = [
   { name: 'Backend', icon: Server, skills: profile.skills.backend },
-  { name: 'Architecture', icon: Layers, skills: profile.skills.architecture },
-  { name: 'Database', icon: Database, skills: profile.skills.database },
-  { name: 'DevOps', icon: Wrench, skills: profile.skills.devops },
-  { name: 'Frontend', icon: Layout, skills: profile.skills.frontend },
-  { name: 'Quality Assurance', icon: CheckCircle, skills: profile.skills.qa }
+  { name: 'Data', icon: Database, skills: profile.skills.data },
+  { name: 'Engineering', icon: Layers, skills: profile.skills.engineering },
+  { name: 'Delivery', icon: Wrench, skills: profile.skills.delivery },
+  { name: 'Frontend', icon: Layout, skills: profile.skills.frontend }
 ]
 </script>
 

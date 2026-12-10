@@ -28,6 +28,8 @@ import { Briefcase, MapPin, Calendar } from 'lucide-vue-next'
               </div>
             </div>
             
+            <p v-if="exp.summary" class="exp-summary">{{ exp.summary }}</p>
+
             <ul class="achievements">
               <li v-for="(ach, i) in exp.achievements" :key="i">{{ ach }}</li>
             </ul>
@@ -117,6 +119,13 @@ import { Briefcase, MapPin, Calendar } from 'lucide-vue-next'
   gap: 0.5rem;
   font-size: 0.85rem;
   color: var(--text-dim);
+}
+
+.exp-summary {
+  color: var(--text-main);
+  font-size: 0.95rem;
+  margin-bottom: 1.2rem;
+  opacity: 0.9;
 }
 
 .achievements {

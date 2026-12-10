@@ -14,11 +14,11 @@ import { Github, Linkedin, ArrowRight } from 'lucide-vue-next'
       <div class="hero-content">
         <div class="badge fade-in">Available for new opportunities</div>
         <h1 class="fade-in">
-          Scalable <span class="text-gradient">Backend</span> Solutions for Modern Apps
+          Scalable <span class="text-gradient">Backend</span> Systems & <span class="text-gradient">Intelligent AI</span> Solutions for Modern Apps
         </h1>
         <p class="fade-in description">
-          Hi, I'm <span class="highlight">{{ profile.name }}</span>. I architect robust infrastructures 
-          and high-performance APIs with <span class="highlight">Laravel & Node.js</span>.
+          Hi, I'm <span class="highlight">{{ profile.name }}</span>. I build scalable backend systems 
+          and production-ready AI integrations using <span class="highlight">Node.js, Laravel, and Go</span>.
         </p>
         
         <div class="hero-actions fade-in">
